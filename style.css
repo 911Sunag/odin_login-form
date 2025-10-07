@@ -1,0 +1,170 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Odin font';
+    src: url('resorces/Norse-Bold.otf') format('opentype');
+}
+
+body{
+    font-family: odin font; 
+    display: flex;
+    flex-direction: row;  
+    
+}
+
+/* img-log text */
+
+.img img{
+    height:100vh;
+    width: 0 auto;
+}
+h1{
+    color: aliceblue;
+}
+.logo{
+    background-color: hsla(0, 0%, 0%, 0.506);
+    width: 29.7vw;
+    position: absolute;
+    top: 150px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo img{
+    height: 100px;  
+}
+
+.logo p{
+    font-size: 6rem;
+    color: azure;
+    margin-left: 15px;   
+}
+.text{
+    position: absolute;
+    bottom: 15px;
+    left: 150px;
+    font-size: 10px;
+    color: aliceblue;
+}
+
+.text a{
+    text-decoration: none;
+    color: rgba(173, 173, 175, 0.764);
+    
+
+}
+.text a:hover{
+    text-decoration: underline;
+}
+
+/* text-msg-top */
+.text-msg-top {
+    background-color: rgb(220, 221, 222);
+    color: rgb(60, 60, 60);
+    font-size: 1.5rem;
+    height: 36vh;
+    width: 966px;
+    text-align: left;
+    padding: 30px 90px ;
+    line-height: 30px;
+    
+}
+.text-msg-top i{
+    color: rgba(1, 97, 1, 0.684);
+}
+
+
+.lets-do-this{
+    background-color: rgb(255, 255, 255);
+    height: 35vh;
+   width: 966px;
+
+    display: flex;
+    align-items: center;
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.259);
+    
+    
+}
+
+.lets h1{
+    color: rgb(60, 60, 60);
+    margin-left: 89px;
+    margin-top: 10px;
+}
+
+.f3 {
+    color: rgba(65, 63, 63, 0.886);
+    line-height: 30px;
+    margin: 0 89px;
+    
+}
+.s3{
+    color: rgba(65, 63, 63, 0.886);
+    line-height: 30px;
+    margin: 0 100px;
+}
+
+.f3  input{
+    border-radius: 8px;
+    height: 40px;
+    border: 2px solid rgba(213, 211, 211, 0.475);
+    width: 20vw;
+}
+.s3 input{
+    border-radius: 8px;
+    height: 40px;
+    border: 2px solid rgba(213, 211, 211, 0.475);
+    width: 20vw;
+
+}
+
+.f3  input:focus{
+    outline: 2px solid blue;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.738);
+}
+.s3  input:focus{
+    outline: 2px solid red;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.738);
+}
+
+.c-btn{
+    background-color: rgb(220, 221, 222);
+    height: 22vh;
+    width: 966px;
+
+}
+
+.c-btn button{
+    font-family:'Odin font';
+    font-size: 17px;
+    margin-left: 89px;
+    margin-top: 20px;
+    height: 7vh;
+    width: 11vw;
+    text-align: center;
+    background-color: green;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+
+}
+
+.c-btn button:hover{
+    background-color:  rgb(1, 97, 1);
+}
+
+.c-btn p {
+    color: rgb(60, 60, 60);
+    line-height: 45px;
+    margin-left: 89px;
+} 
+.c-btn p a{
+    color: rgba(1, 97, 1, 0.684);
+}
+
+
